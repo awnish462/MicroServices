@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/AshokItSBMS.iml" filepath="$PROJECT_DIR$/.idea/AshokItSBMS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Proj-02-CircuitBreaker/Proj-02-CircuitBreaker.iml" filepath="$PROJECT_DIR$/Proj-02-CircuitBreaker/Proj-02-CircuitBreaker.iml" />
+    </modules>
+  </component>
+</project>

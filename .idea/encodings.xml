@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/Proj-01-ConfigServer/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Proj-01-Greet/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Proj-01-Welcome/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Proj-02-CircuitBreaker/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Proj-02-Greet/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Proj-02-Welcome/src/main/java" charset="UTF-8" />
+  </component>
+</project>
